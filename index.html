@@ -3,52 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aperture Science - Portal 2</title>
+    <title>Paradise Beach Resort - Tropical Paradise</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- Portal 2 themed web fonts loaded locally for security -->
+    <!-- Using web-safe fonts for better compatibility -->
 </head>
 <body>
     <div class="cursor-trail"></div>
     
     <!-- Animated Background -->
     <div class="background">
-        <div class="grid-overlay"></div>
-        <div class="particle-system">
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
-            <div class="particle"></div>
+        <div class="ocean-overlay"></div>
+        <div class="floating-particles">
+            <div class="particle seashell"></div>
+            <div class="particle sand-grain"></div>
+            <div class="particle bubble"></div>
+            <div class="particle sand-grain"></div>
+            <div class="particle seashell"></div>
+            <div class="particle bubble"></div>
+            <div class="particle sand-grain"></div>
+            <div class="particle seashell"></div>
         </div>
-        <div class="portal-rings">
-            <div class="ring ring-1"></div>
-            <div class="ring ring-2"></div>
-            <div class="ring ring-3"></div>
+        <div class="wave-animations">
+            <div class="wave wave-1"></div>
+            <div class="wave wave-2"></div>
+            <div class="wave wave-3"></div>
         </div>
     </div>
 
     <!-- Header -->
     <header class="header">
         <div class="logo-container">
-            <div class="aperture-logo">
-                <div class="aperture-center"></div>
-                <div class="aperture-blade aperture-blade-1"></div>
-                <div class="aperture-blade aperture-blade-2"></div>
-                <div class="aperture-blade aperture-blade-3"></div>
-                <div class="aperture-blade aperture-blade-4"></div>
-                <div class="aperture-blade aperture-blade-5"></div>
-                <div class="aperture-blade aperture-blade-6"></div>
+            <div class="sun-logo">
+                <div class="sun-center"></div>
+                <div class="sun-ray sun-ray-1"></div>
+                <div class="sun-ray sun-ray-2"></div>
+                <div class="sun-ray sun-ray-3"></div>
+                <div class="sun-ray sun-ray-4"></div>
+                <div class="sun-ray sun-ray-5"></div>
+                <div class="sun-ray sun-ray-6"></div>
+                <div class="sun-ray sun-ray-7"></div>
+                <div class="sun-ray sun-ray-8"></div>
             </div>
-            <h1 class="company-name">APERTURE SCIENCE</h1>
+            <h1 class="resort-name">PARADISE BEACH</h1>
         </div>
         <nav class="nav">
-            <a href="#home" class="nav-link" data-text="HOME">HOME</a>
-            <a href="#testing" class="nav-link" data-text="TESTING">TESTING</a>
-            <a href="#portals" class="nav-link" data-text="PORTALS">PORTALS</a>
-            <a href="#glados" class="nav-link" data-text="GLaDOS">GLaDOS</a>
+            <a href="#home" class="nav-link" data-text="HOME">🏠 HOME</a>
+            <a href="#beach" class="nav-link" data-text="BEACH">🏖️ BEACH</a>
+            <a href="#activities" class="nav-link" data-text="ACTIVITIES">🌊 ACTIVITIES</a>
+            <a href="#contact" class="nav-link" data-text="CONTACT">📞 CONTACT</a>
         </nav>
     </header>
 
@@ -58,117 +60,127 @@
         <section id="home" class="hero">
             <div class="hero-content">
                 <h2 class="hero-title">
-                    <span class="glitch-text" data-text="WELCOME TO APERTURE SCIENCE">WELCOME TO APERTURE SCIENCE</span>
+                    <span class="tropical-text" data-text="ESCAPE TO PARADISE">ESCAPE TO PARADISE</span>
                 </h2>
                 <p class="hero-subtitle typewriter">
-                    The future of science is here. We do what we must because we can.
+                    Where crystal blue waters meet endless sunshine. Your perfect beach getaway awaits.
                 </p>
                 <div class="hero-buttons">
-                    <button class="portal-button portal-button-orange" data-portal="orange">
-                        <span class="button-text">ENTER FACILITY</span>
-                        <div class="button-energy"></div>
+                    <button class="beach-button beach-button-sunset" data-theme="sunset">
+                        <span class="button-text">🌅 BOOK NOW</span>
+                        <div class="button-glow"></div>
                     </button>
-                    <button class="portal-button portal-button-blue" data-portal="blue">
-                        <span class="button-text">VIEW TESTS</span>
-                        <div class="button-energy"></div>
+                    <button class="beach-button beach-button-ocean" data-theme="ocean">
+                        <span class="button-text">🌊 EXPLORE</span>
+                        <div class="button-glow"></div>
                     </button>
                 </div>
             </div>
-            <div class="hero-portal">
-                <div class="portal orange-portal">
-                    <div class="portal-rim"></div>
-                    <div class="portal-energy"></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Testing Section -->
-        <section id="testing" class="section testing-section">
-            <div class="section-header">
-                <h3 class="section-title">
-                    <span class="glitch-text" data-text="TESTING PROCEDURES">TESTING PROCEDURES</span>
-                </h3>
-            </div>
-            <div class="test-chambers">
-                <div class="test-chamber">
-                    <div class="chamber-number">01</div>
-                    <h4 class="chamber-title">Portal Basics</h4>
-                    <p class="chamber-description">Learn the fundamentals of portal technology</p>
-                    <div class="chamber-status active">ACTIVE</div>
-                </div>
-                <div class="test-chamber">
-                    <div class="chamber-number">02</div>
-                    <h4 class="chamber-title">Momentum Conservation</h4>
-                    <p class="chamber-description">Understanding speedy thing goes in, speedy thing comes out</p>
-                    <div class="chamber-status active">ACTIVE</div>
-                </div>
-                <div class="test-chamber">
-                    <div class="chamber-number">03</div>
-                    <h4 class="chamber-title">Advanced Techniques</h4>
-                    <p class="chamber-description">Complex multi-room portal navigation</p>
-                    <div class="chamber-status inactive">INACTIVE</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portals Section -->
-        <section id="portals" class="section portals-section">
-            <div class="section-header">
-                <h3 class="section-title">
-                    <span class="glitch-text" data-text="PORTAL TECHNOLOGY">PORTAL TECHNOLOGY</span>
-                </h3>
-            </div>
-            <div class="portal-demo">
-                <div class="portal-pair">
-                    <div class="portal orange-portal-large">
-                        <div class="portal-rim"></div>
-                        <div class="portal-energy"></div>
-                        <div class="portal-spark"></div>
-                    </div>
-                    <div class="connection-line"></div>
-                    <div class="portal blue-portal-large">
-                        <div class="portal-rim"></div>
-                        <div class="portal-energy"></div>
-                        <div class="portal-spark"></div>
-                    </div>
-                </div>
-                <div class="portal-info">
-                    <div class="info-panel">
-                        <h4>Quantum Entanglement</h4>
-                        <p>Our patented portal technology creates stable wormholes through folded space-time.</p>
+            <div class="hero-visual">
+                <div class="palm-tree">
+                    <div class="palm-trunk"></div>
+                    <div class="palm-leaves">
+                        <div class="leaf leaf-1"></div>
+                        <div class="leaf leaf-2"></div>
+                        <div class="leaf leaf-3"></div>
+                        <div class="leaf leaf-4"></div>
+                        <div class="leaf leaf-5"></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- GLaDOS Section -->
-        <section id="glados" class="section glados-section">
+        <!-- Beach Section -->
+        <section id="beach" class="section beach-section">
             <div class="section-header">
                 <h3 class="section-title">
-                    <span class="glitch-text" data-text="GLaDOS SYSTEM">GLaDOS SYSTEM</span>
+                    <span class="tropical-text" data-text="PRISTINE BEACHES">PRISTINE BEACHES</span>
                 </h3>
             </div>
-            <div class="glados-interface">
-                <div class="glados-eye">
-                    <div class="eye-outer">
-                        <div class="eye-inner">
-                            <div class="eye-pupil"></div>
+            <div class="beach-experiences">
+                <div class="beach-card">
+                    <div class="beach-icon">🏖️</div>
+                    <h4 class="beach-title">Golden Sands</h4>
+                    <p class="beach-description">Miles of pristine golden sand beaches perfect for relaxation</p>
+                    <div class="beach-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="beach-card">
+                    <div class="beach-icon">🌊</div>
+                    <h4 class="beach-title">Crystal Waters</h4>
+                    <p class="beach-description">Crystal clear turquoise waters ideal for swimming and snorkeling</p>
+                    <div class="beach-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="beach-card">
+                    <div class="beach-icon">🌺</div>
+                    <h4 class="beach-title">Tropical Paradise</h4>
+                    <p class="beach-description">Lush tropical gardens with exotic flowers and palm trees</p>
+                    <div class="beach-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities Section -->
+        <section id="activities" class="section activities-section">
+            <div class="section-header">
+                <h3 class="section-title">
+                    <span class="tropical-text" data-text="BEACH ACTIVITIES">BEACH ACTIVITIES</span>
+                </h3>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-item">
+                    <div class="activity-visual">
+                        <div class="surfboard">
+                            <div class="surfboard-deck"></div>
+                        </div>
+                    </div>
+                    <div class="activity-info">
+                        <h4>🏄‍♂️ Surfing Lessons</h4>
+                        <p>Ride the perfect waves with our experienced instructors</p>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <div class="activity-visual">
+                        <div class="snorkel-gear">
+                            <div class="mask"></div>
+                            <div class="snorkel"></div>
+                        </div>
+                    </div>
+                    <div class="activity-info">
+                        <h4>🤿 Snorkeling Adventures</h4>
+                        <p>Explore vibrant coral reefs and tropical marine life</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <h3 class="section-title">
+                    <span class="tropical-text" data-text="CONTACT PARADISE">CONTACT PARADISE</span>
+                </h3>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">🏖️</div>
+                        <div class="contact-details">
+                            <h4>Paradise Beach Resort</h4>
+                            <p>123 Tropical Paradise Lane<br>Sunshine Bay, Paradise Island</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Call Paradise</h4>
+                            <p>+1 (555) PARADISE<br>Available 24/7</p>
                         </div>
                     </div>
                 </div>
-                <div class="glados-messages">
-                    <div class="message-container">
-                        <p class="glados-message" id="glados-text">
-                            Hello, and welcome to the Aperture Science Computer-Aided Enrichment Center.
-                        </p>
-                        <div class="audio-waveform">
-                            <div class="waveform-bar"></div>
-                            <div class="waveform-bar"></div>
-                            <div class="waveform-bar"></div>
-                            <div class="waveform-bar"></div>
-                            <div class="waveform-bar"></div>
-                        </div>
-                    </div>
+                <div class="sunset-horizon">
+                    <div class="sun-setting"></div>
+                    <div class="horizon-line"></div>
+                    <div class="water-reflection"></div>
                 </div>
             </div>
         </section>
@@ -177,9 +189,9 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-content">
-            <p>&copy; 2024 Aperture Science. All rights reserved. | "We do what we must because we can."</p>
-            <div class="warning-text">
-                ⚠️ Portal Gun technology is not suitable for organic tissue. Side effects may include disintegration.
+            <p>&copy; 2024 Paradise Beach Resort. All rights reserved. | "Life's a beach, enjoy the waves."</p>
+            <div class="beach-motto">
+                🌴 Creating tropical memories since forever. Come for the sun, stay for the paradise. 🌺
             </div>
         </div>
     </footer>

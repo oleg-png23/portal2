@@ -1,0 +1,29 @@
+{
+  "name": "beach-paradise-website",
+  "version": "1.0.0",
+  "description": "An absolutely stunning beach-style website with tropical vibes",
+  "main": "index.html",
+  "scripts": {
+    "start": "bun run serve",
+    "serve": "bun --bun run server.js",
+    "build": "echo 'Static site - no build needed'",
+    "test": "echo 'Tests would go here'",
+    "lint": "echo 'HTML/CSS/JS validation would go here'",
+    "format": "echo 'Code formatting would go here'"
+  },
+  "keywords": [
+    "beach",
+    "website",
+    "tropical",
+    "paradise",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Beach Paradise Team",
+  "license": "MIT",
+  "devDependencies": {
+    "bun": "^1.0.0"
+  }
+}
