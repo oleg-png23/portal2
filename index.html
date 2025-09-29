@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aperture Science - Portal 2</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Portal 2 themed web fonts loaded locally for security -->
+</head>
+<body>
+    <div class="cursor-trail"></div>
+    
+    <!-- Animated Background -->
+    <div class="background">
+        <div class="grid-overlay"></div>
+        <div class="particle-system">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="portal-rings">
+            <div class="ring ring-1"></div>
+            <div class="ring ring-2"></div>
+            <div class="ring ring-3"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-container">
+            <div class="aperture-logo">
+                <div class="aperture-center"></div>
+                <div class="aperture-blade aperture-blade-1"></div>
+                <div class="aperture-blade aperture-blade-2"></div>
+                <div class="aperture-blade aperture-blade-3"></div>
+                <div class="aperture-blade aperture-blade-4"></div>
+                <div class="aperture-blade aperture-blade-5"></div>
+                <div class="aperture-blade aperture-blade-6"></div>
+            </div>
+            <h1 class="company-name">APERTURE SCIENCE</h1>
+        </div>
+        <nav class="nav">
+            <a href="#home" class="nav-link" data-text="HOME">HOME</a>
+            <a href="#testing" class="nav-link" data-text="TESTING">TESTING</a>
+            <a href="#portals" class="nav-link" data-text="PORTALS">PORTALS</a>
+            <a href="#glados" class="nav-link" data-text="GLaDOS">GLaDOS</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">
+                    <span class="glitch-text" data-text="WELCOME TO APERTURE SCIENCE">WELCOME TO APERTURE SCIENCE</span>
+                </h2>
+                <p class="hero-subtitle typewriter">
+                    The future of science is here. We do what we must because we can.
+                </p>
+                <div class="hero-buttons">
+                    <button class="portal-button portal-button-orange" data-portal="orange">
+                        <span class="button-text">ENTER FACILITY</span>
+                        <div class="button-energy"></div>
+                    </button>
+                    <button class="portal-button portal-button-blue" data-portal="blue">
+                        <span class="button-text">VIEW TESTS</span>
+                        <div class="button-energy"></div>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-portal">
+                <div class="portal orange-portal">
+                    <div class="portal-rim"></div>
+                    <div class="portal-energy"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testing Section -->
+        <section id="testing" class="section testing-section">
+            <div class="section-header">
+                <h3 class="section-title">
+                    <span class="glitch-text" data-text="TESTING PROCEDURES">TESTING PROCEDURES</span>
+                </h3>
+            </div>
+            <div class="test-chambers">
+                <div class="test-chamber">
+                    <div class="chamber-number">01</div>
+                    <h4 class="chamber-title">Portal Basics</h4>
+                    <p class="chamber-description">Learn the fundamentals of portal technology</p>
+                    <div class="chamber-status active">ACTIVE</div>
+                </div>
+                <div class="test-chamber">
+                    <div class="chamber-number">02</div>
+                    <h4 class="chamber-title">Momentum Conservation</h4>
+                    <p class="chamber-description">Understanding speedy thing goes in, speedy thing comes out</p>
+                    <div class="chamber-status active">ACTIVE</div>
+                </div>
+                <div class="test-chamber">
+                    <div class="chamber-number">03</div>
+                    <h4 class="chamber-title">Advanced Techniques</h4>
+                    <p class="chamber-description">Complex multi-room portal navigation</p>
+                    <div class="chamber-status inactive">INACTIVE</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portals Section -->
+        <section id="portals" class="section portals-section">
+            <div class="section-header">
+                <h3 class="section-title">
+                    <span class="glitch-text" data-text="PORTAL TECHNOLOGY">PORTAL TECHNOLOGY</span>
+                </h3>
+            </div>
+            <div class="portal-demo">
+                <div class="portal-pair">
+                    <div class="portal orange-portal-large">
+                        <div class="portal-rim"></div>
+                        <div class="portal-energy"></div>
+                        <div class="portal-spark"></div>
+                    </div>
+                    <div class="connection-line"></div>
+                    <div class="portal blue-portal-large">
+                        <div class="portal-rim"></div>
+                        <div class="portal-energy"></div>
+                        <div class="portal-spark"></div>
+                    </div>
+                </div>
+                <div class="portal-info">
+                    <div class="info-panel">
+                        <h4>Quantum Entanglement</h4>
+                        <p>Our patented portal technology creates stable wormholes through folded space-time.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GLaDOS Section -->
+        <section id="glados" class="section glados-section">
+            <div class="section-header">
+                <h3 class="section-title">
+                    <span class="glitch-text" data-text="GLaDOS SYSTEM">GLaDOS SYSTEM</span>
+                </h3>
+            </div>
+            <div class="glados-interface">
+                <div class="glados-eye">
+                    <div class="eye-outer">
+                        <div class="eye-inner">
+                            <div class="eye-pupil"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glados-messages">
+                    <div class="message-container">
+                        <p class="glados-message" id="glados-text">
+                            Hello, and welcome to the Aperture Science Computer-Aided Enrichment Center.
+                        </p>
+                        <div class="audio-waveform">
+                            <div class="waveform-bar"></div>
+                            <div class="waveform-bar"></div>
+                            <div class="waveform-bar"></div>
+                            <div class="waveform-bar"></div>
+                            <div class="waveform-bar"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Aperture Science. All rights reserved. | "We do what we must because we can."</p>
+            <div class="warning-text">
+                ⚠️ Portal Gun technology is not suitable for organic tissue. Side effects may include disintegration.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
